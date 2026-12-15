@@ -1,0 +1,12 @@
+# Shopify Liquid SEO Auditor
+
+Audits Shopify storefront HTML/Liquid output for canonical URLs, `Product` JSON-LD structured data, and image `alt` attributes.
+
+## Quick Start
+```bash
+PYTHONPATH=src python3 -m unittest discover -s tests -v
+```
+
+## Maintainer
+- **Rayees Yousuf** — [GitHub](https://github.com/RayeesYousufGenAi) • [LinkedIn](https://linkedin.com/in/rayeesyousuf) • [Portfolio](https://rayeesyousuf.is-a.dev)
+- License: MIT
